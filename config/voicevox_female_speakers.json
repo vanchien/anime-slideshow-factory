@@ -1,0 +1,27 @@
+{
+  "source": "Official VOICEVOX character introductions (voicevox.hiroshiba.jp / VOICEVOX project). Gender is taken only from published character profiles, not inferred from voice timbre.",
+  "updated": "2026-11-08",
+  "speakers": [
+    {
+      "speakerUuid": "7ffcb7ce-00ec-4bdc-82cd-45a8889e43ff",
+      "name": "四国めたん",
+      "gender": "female",
+      "preferredStyleNames": ["ノーマル", "あまあま", "つよつよ"],
+      "licenseNote": "Tuân thủ policy.md của 四国めたん trong bản cài VOICEVOX."
+    },
+    {
+      "speakerUuid": "35b2c544-660e-401e-b503-0e14c635303a",
+      "name": "春日部つむぎ",
+      "gender": "female",
+      "preferredStyleNames": ["ノーマル"],
+      "licenseNote": "Tuân thủ policy.md của 春日部つむぎ trong bản cài VOICEVOX."
+    },
+    {
+      "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+      "name": "雨晴はう",
+      "gender": "female",
+      "preferredStyleNames": ["ノーマル"],
+      "licenseNote": "Tuân thủ policy.md của 雨晴はう trong bản cài VOICEVOX."
+    }
+  ]
+}

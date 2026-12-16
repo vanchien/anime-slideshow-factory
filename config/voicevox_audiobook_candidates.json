@@ -1,0 +1,35 @@
+{
+  "purpose": "Japanese audiobook narrator audition candidates. Style IDs are never hardcoded; they are resolved from live GET /speakers by speaker name.",
+  "updated": "2026-11-08",
+  "previewText": "静かな夜の中、彼はゆっくりと目を開いた。\n\nかつて誰にも必要とされなかった少年は、今、自分の運命を変える力を手に入れようとしていた。\n\nその力が何を意味するのか、まだ誰も知らない。\n\nただ一つ確かなことは、彼の物語がここから始まるということだった。",
+  "defaultParams": {
+    "speedScale": 0.95,
+    "pitchScale": 0,
+    "intonationScale": 1,
+    "volumeScale": 1,
+    "pauseSec": 0.18
+  },
+  "candidates": [
+    {
+      "key": "kyushu_sora",
+      "name": "九州そら",
+      "preferredStyleNames": ["ノーマル"],
+      "credit": "VOICEVOX:九州そら",
+      "licenseNote": "Tuân thủ trang nhân vật và policy của 九州そら trên voicevox.hiroshiba.jp trước khi dùng thương mại. Credit: VOICEVOX:九州そら."
+    },
+    {
+      "key": "namine_ritsu",
+      "name": "波音リツ",
+      "preferredStyleNames": ["ノーマル"],
+      "credit": "VOICEVOX:波音リツ",
+      "licenseNote": "Tuân thủ trang nhân vật và policy của 波音リツ trên voicevox.hiroshiba.jp trước khi dùng thương mại. Credit: VOICEVOX:波音リツ."
+    },
+    {
+      "key": "shikoku_metan",
+      "name": "四国めたん",
+      "preferredStyleNames": ["ノーマル"],
+      "credit": "VOICEVOX:四国めたん",
+      "licenseNote": "Tuân thủ trang nhân vật và policy.md của 四国めたん trong bản cài VOICEVOX trước khi dùng thương mại. Credit: VOICEVOX:四国めたん."
+    }
+  ]
+}

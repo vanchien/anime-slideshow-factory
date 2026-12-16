@@ -1,0 +1,77 @@
+{
+  "source": "Official VOICEVOX VVM releases (github.com/VOICEVOX/voicevox_vvm). Digests are verified against the live GitHub release asset digest at download time.",
+  "releaseApi": "https://api.github.com/repos/VOICEVOX/voicevox_vvm/releases/latest",
+  "releaseFallbackTag": "0.17.1",
+  "termsHub": "https://voicevox.hiroshiba.jp/",
+  "modelLicenseUrl": "https://github.com/VOICEVOX/voicevox_vvm/blob/main/README.md",
+  "libraries": [
+    {
+      "id": "vvm-0",
+      "fileName": "0.vvm",
+      "priority": true,
+      "publisher": "VOICEVOX Project",
+      "speakers": [
+        {
+          "name": "四国めたん",
+          "credit": "VOICEVOX:四国めたん",
+          "termsUrl": "https://voicevox.hiroshiba.jp/term/shikoku_metan/",
+          "commercialNote": "Kiểm tra điều khoản nhân vật 四国めたん trước khi dùng thương mại."
+        },
+        {
+          "name": "春日部つむぎ",
+          "credit": "VOICEVOX:春日部つむぎ",
+          "termsUrl": "https://voicevox.hiroshiba.jp/term/kasukabe_tsumugi/",
+          "commercialNote": "Kiểm tra điều khoản nhân vật 春日部つむぎ trước khi dùng thương mại."
+        },
+        {
+          "name": "雨晴はう",
+          "credit": "VOICEVOX:雨晴はう",
+          "termsUrl": "https://voicevox.hiroshiba.jp/term/amehare_hau/",
+          "commercialNote": "Kiểm tra điều khoản nhân vật 雨晴はう trước khi dùng thương mại."
+        }
+      ]
+    },
+    {
+      "id": "vvm-1",
+      "fileName": "1.vvm",
+      "priority": true,
+      "publisher": "VOICEVOX Project",
+      "speakers": [
+        {
+          "name": "冥鳴ひまり",
+          "credit": "VOICEVOX:冥鳴ひまり",
+          "termsUrl": "https://voicevox.hiroshiba.jp/term/meimei_himari/",
+          "commercialNote": "Kiểm tra điều khoản nhân vật 冥鳴ひまり trước khi dùng thương mại."
+        }
+      ]
+    },
+    {
+      "id": "vvm-2",
+      "fileName": "2.vvm",
+      "priority": true,
+      "publisher": "VOICEVOX Project",
+      "speakers": [
+        {
+          "name": "九州そら",
+          "credit": "VOICEVOX:九州そら",
+          "termsUrl": "https://voicevox.hiroshiba.jp/term/kyushu_sora/",
+          "commercialNote": "Kiểm tra điều khoản nhân vật 九州そら trước khi dùng thương mại."
+        }
+      ]
+    },
+    {
+      "id": "vvm-3",
+      "fileName": "3.vvm",
+      "priority": true,
+      "publisher": "VOICEVOX Project",
+      "speakers": [
+        {
+          "name": "波音リツ",
+          "credit": "VOICEVOX:波音リツ",
+          "termsUrl": "https://voicevox.hiroshiba.jp/term/namine_ritsu/",
+          "commercialNote": "Kiểm tra điều khoản nhân vật 波音リツ trước khi dùng thương mại."
+        }
+      ]
+    }
+  ]
+}

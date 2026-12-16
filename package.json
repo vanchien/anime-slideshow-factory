@@ -1,0 +1,68 @@
+{
+  "name": "anime-slideshow-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Anime Slideshow Factory — desktop nền tảng sản xuất slideshow anime.",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "vitest run",
+    "dist": "electron-vite build && electron-builder --win nsis --publish never"
+  },
+  "build": {
+    "appId": "local.anime-slideshow-factory",
+    "productName": "Anime Slideshow Factory",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**/*",
+      "config/**/*",
+      "scripts/**/*",
+      "tools/japanese-voice/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "tools/japanese-voice/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "deleteAppDataOnUninstall": false,
+      "createDesktopShortcut": true
+    }
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "electron": "^45.2.3",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  }
+}

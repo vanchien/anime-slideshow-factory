@@ -1,0 +1,29 @@
+{
+  "priority": ["openai", "muse"],
+  "retry": {
+    "maxAttempts": 2,
+    "backoffMs": 0,
+    "retryable": ["network", "server", "rate_limit", "download", "invalid_image"]
+  },
+  "failover": {
+    "fromOpenAi": ["quota", "billing", "model_unavailable", "invalid_key", "missing_key"]
+  },
+  "budget": {
+    "warningRatio": 0.8,
+    "museCreditUsd": 0,
+    "museImageCredits": 1
+  },
+  "openai": {
+    "size": "1024x1024"
+  },
+  "muse": {
+    "imageGenerationSupported": true
+  },
+  "download": {
+    "timeoutMs": 20000,
+    "maxBytes": 15000000
+  },
+  "validation": {
+    "minBytes": 24
+  }
+}
